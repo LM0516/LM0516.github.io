@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+  {% assign target = '/' | relative_url | append: page.fragment %}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="refresh" content="0; url={{ target | escape }}">
+  <title>{{ page.title | escape }}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <p><a href="{{ target | escape }}">Continue to {{ page.title | escape }}</a></p>
+</body>
+</html>
