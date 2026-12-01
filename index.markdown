@@ -1,5 +1,6 @@
 ---
 layout: default
+title: Lorenzo Minuz
 ---
 
 # {{ site.title }}
